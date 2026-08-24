@@ -2,9 +2,15 @@
 
 Convert PDF files to editable Word (DOCX) documents using the Conv2PDF API.
 
+## Screenshots
+
+| Homepage | PDF selected |
+|----------|--------------|
+| ![Homepage](docs/screenshots/01-homepage.png) | ![PDF selected](docs/screenshots/02-upload-pdf.png) |
+
 This repository includes:
 
-- **PHP web application** (legacy) — runs under XAMPP/Apache with PHP.
+- **Web application** (`web/`) — PHP site for cPanel / Apache hosting.
 - **Windows desktop application** (`desktop/`) — native .NET 8 WinForms app, publishable as a portable `.exe` with no PHP or web server required.
 
 ## Windows desktop application (recommended for end users)
