@@ -215,3 +215,7 @@ Your hosting provider may block outbound HTTPS to `api.conv2pdf.com`. Check [sta
 
 **The database is not available**  
 Confirm MySQL is running and `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASS` in `.env` are correct. The PHP `pdo_mysql` extension must be enabled.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
