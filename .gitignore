@@ -1,12 +1,24 @@
+# Secrets
 .env
-uploads/*
-!uploads/.gitkeep
-!uploads/.htaccess
-!uploads/index.php
-converted/*
-!converted/.gitkeep
-!converted/.htaccess
-!converted/index.php
-*.log
-.DS_Store
+
+# .NET build output
+bin/
+obj/
+desktop/bin/
+desktop/obj/
+
+# Published Windows executable (too large for GitHub; rebuild with publish-windows.bat)
+portable-windows/*.exe
+portable-windows/*.pdb
+portable-windows/*.dll
+
+# Local archives
+*.zip
+
+# OS / editor
 Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+*.user
+*.suo
