@@ -1,0 +1,12 @@
+.env
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+!uploads/index.php
+converted/*
+!converted/.gitkeep
+!converted/.htaccess
+!converted/index.php
+*.log
+.DS_Store
+Thumbs.db
